@@ -2,6 +2,11 @@
 
 API REST hecha con Node.js, Express y Mongoose para gestionar personas de un equipo (con sus habilidades) y requerimientos. Calcula qué personas encajan mejor con cada requerimiento. Tiene registro y login con JWT, roles (`admin` y `lector`) y validación con Zod. No tiene frontend: se prueba con Postman o EchoAPI.
 
+## Autores
+
+- David Erazo
+- Jose Illera
+
 ## Instalación y ejecución
 
 Requisitos: Node.js 18 o superior y MongoDB en local (o una base en MongoDB Atlas).
